@@ -1,59 +1,73 @@
 body {
-font-family: 'Poppins', sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
-*{
+
+* {
     padding: 0;
     margin: 0;
 }
-.navbar{
+
+.navbar {
     padding: 10px;
     display: flex;
     justify-content: space-around;
     margin-top: 10px;
     cursor: pointer;
 }
-.navbar__nav__s1 img{
+
+.navbar__nav__s1 img {
     height: 25px;
     margin-top: 5px;
     margin-right: 5px;
 
 }
-.navbar__nav__s1{
+
+.navbar__nav__s1 {
     display: flex;
 }
-.navbar__nav__s2, .navbar__nav__s3{
+
+.navbar__nav__s2,
+.navbar__nav__s3 {
     display: flex;
     justify-content: space-around;
     gap: 15px;
     align-items: center;
     border: 2px;
 }
-.navbar__nav__s3__btn{
-    border:none ;
+
+.navbar__nav__s3__btn {
+    border: none;
     background-color: black;
     color: white;
     padding: 10px;
     border-radius: 40px;
 }
-.navbar__nav__s2 p, .navbar__nav__s3 p{
+
+.navbar__nav__s2 p,
+.navbar__nav__s3 p {
     background-color: rgb(255, 255, 255);
     padding: 10px;
     border-radius: 40px;
-    
+
 }
-.navbar__nav__s2 p:hover{
+
+.navbar__nav__s2 p:hover {
     background-color: rgb(219, 225, 225);
     padding: 10px;
     border-radius: 40px;
 }
-.navbar__nav__s3 p:hover{
+
+.navbar__nav__s3 p:hover {
     background-color: rgb(219, 225, 225);
     padding: 10px;
     border-radius: 40px;
+}
+.navbar__nav__s4{
+    display: none;
 }
 /* ///////////// */
 
-.where{
+.where {
     padding: 10px;
     font-size: 25px;
     display: flex;
@@ -98,14 +112,14 @@ font-family: 'Poppins', sans-serif;
 }
 
 /* search */
-    .search {
+.search {
     margin-top: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
-    }
+}
 
-    .search-container {
+.search-container {
     position: relative;
     width: 700px;
     background-color: #f5f5f5;
@@ -113,17 +127,17 @@ font-family: 'Poppins', sans-serif;
     padding: 10px 15px;
     display: flex;
     align-items: center;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
 
-    .search-container i {
+.search-container i {
     color: #004225;
     font-size: 18px;
     margin-right: 10px;
     margin-left: 5px;
-    }
+}
 
-    .search-container input {
+.search-container input {
     flex: 1;
     border: none;
     outline: none;
@@ -132,9 +146,9 @@ font-family: 'Poppins', sans-serif;
     border-radius: 30px;
     background-color: transparent;
     color: #333;
-    }
+}
 
-    .search-container button {
+.search-container button {
     background-color: #00e640;
     color: black;
     border: none;
@@ -143,40 +157,46 @@ font-family: 'Poppins', sans-serif;
     font-size: 16px;
     cursor: pointer;
     transition: background-color 0.3s ease;
-    }
+}
 
-    .search-container button:hover {
+.search-container button:hover {
     background-color: #00cc36;
-    }
+}
+
 /* ///////////////////////// */
-.food__bg{
-    
+.food__bg {
+
     padding: 10px;
     margin-top: 50px;
     position: relative;
 }
-.food__bg__1{
+
+.food__bg__1 {
     display: flex;
     justify-content: center;
-    
+
 }
-.food__bg__1 img{
+
+.food__bg__1 img {
     height: 500px;
     width: 1000px;
     border-radius: 15px;
     transition: transform 1s ease-in-out;
-    
+
 }
+
 .food__bg__1 img:hover {
     transform: scale(1.05);
 }
-.food__bg__2{
+
+.food__bg__2 {
     position: absolute;
     top: 40px;
     left: 300px;
     color: white;
 }
-.food__bg__2 button{
+
+.food__bg__2 button {
     margin-top: 10px;
     padding: 13px;
     border-radius: 20px;
@@ -185,26 +205,30 @@ font-family: 'Poppins', sans-serif;
 
 
 /* photo */
-.photo{
+.photo {
     margin-top: 50px;
-    
-    
+
+
 }
-.photo__1{
+
+.photo__1 {
     text-align: center;
 }
-.photo__image{
+
+.photo__image {
     display: flex;
     justify-content: center;
 
 }
-.photo__image img{
+
+.photo__image img {
     width: 235px;
     padding: 10px;
     border-radius: 20px;
     transition-duration: 2s;
 }
-.photo__image img:hover{
+
+.photo__image img:hover {
     transform: translateY(-5px);
 }
 
@@ -223,7 +247,7 @@ font-family: 'Poppins', sans-serif;
     color: #004225;
 }
 
-.experiences > p {
+.experiences>p {
     font-size: 16px;
     color: #666;
     margin-bottom: 20px;
@@ -240,7 +264,7 @@ font-family: 'Poppins', sans-serif;
     width: 250px;
     background-color: #fff;
     border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     overflow: hidden;
     transition: transform 0.3s;
 }
@@ -359,4 +383,80 @@ font-family: 'Poppins', sans-serif;
     border-radius: 10px;
     border: 1px solid #ccc;
     font-family: 'Poppins', sans-serif;
+}
+
+
+@media screen and (max-width: 800px) {
+    .navbar{
+        justify-content: space-between;
+    }
+   
+    .navbar__nav__s2, .navbar__nav__s3{
+        display: none;
+    }
+    .nav__s2,.nav__s3{
+        display: none;
+    }
+    .navbar__nav__s4{
+    display: block ;
+    margin-top: 6px;
+    }
+    .items, .where{
+        font-size: 12px;
+    }
+    .search{
+        margin-left: 200px;
+        margin-right: 200px;
+    }
+    .fa-house, .fa-house-flag, .fa-plane-circle-check ,.fa-utensils,.fa-camera-retro,.fa-bed{
+        display: none;
+        
+    }
+    .food__bg img{
+        width: 400px;
+        height: 200px;
+    }
+    .food__bg__2{
+        font-size: 8px;
+        margin-left: -240px;
+    }
+    .food__bg__2 button{
+        font-size: 10px;
+        padding: 8px;
+    }
+    .photo__image {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .photo__image img {
+        width: 45%;      
+        margin: 5px;
+    }
+    @media screen and (max-width: 600px) {
+    .photo__image {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .photo__image img {
+        width: 45%;      
+        margin: 5px;
+    }
+}
+@media screen and (max-width: 400px) {
+    .photo__image {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .photo__image img {
+        width: 45%;
+        margin: 5px;
+    }
+    .items p{
+        padding: 10px;
+        font-size: 5px;
+    }
+}
 }
